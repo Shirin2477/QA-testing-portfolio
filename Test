@@ -1,0 +1,65 @@
+# QA Test Cases & Bug Reports
+**Name:** Shirin Eghtesadi
+
+---
+
+## 🔐 Feature: User Login
+
+### ✅ Test Case 1: Valid Login
+**ID:** TC_LOGIN_001  
+**Steps:**
+1. Go to login page  
+2. Enter valid email and password  
+3. Click Login  
+
+**Expected Result:**  
+User logs in successfully and is redirected  
+
+---
+
+### ❌ Test Case 2: Invalid Password
+**ID:** TC_LOGIN_002  
+**Steps:**
+1. Enter valid email  
+2. Enter wrong password  
+3. Click Login  
+
+**Expected Result:**  
+Error message is displayed  
+
+---
+
+### ⚠️ Test Case 3: Empty Fields
+**ID:** TC_LOGIN_003  
+**Steps:**
+1. Leave fields empty  
+2. Click Login  
+
+**Expected Result:**  
+Validation messages appear  
+
+---
+
+## 🐞 Bug Reports
+
+### 🐛 BUG_001: Login Button Not Working
+**Steps:**
+1. Enter valid credentials  
+2. Click Login  
+
+**Expected:** User logs in  
+**Actual:** Nothing happens  
+
+**Severity:** High  
+
+---
+
+### 🐛 BUG_002: No Error Message
+**Steps:**
+1. Enter wrong credentials  
+2. Click Login  
+
+**Expected:** Error message shown  
+**Actual:** No message  
+
+**Severity:** Medium  
