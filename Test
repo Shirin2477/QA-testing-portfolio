@@ -1,65 +1,175 @@
-# QA Test Cases & Bug Reports
-**Name:** Shirin Eghtesadi
+# 🧪 QA Testing Portfolio  
+**Shirin Eghtesadi**  
 
 ---
 
-## 🔐 Feature: User Login
+## 📌 Project Overview  
+This repository demonstrates my practical skills in **Manual Testing** and **Quality Assurance**.  
+It includes test cases and bug reports for a sample web application (E-commerce website).
 
-### ✅ Test Case 1: Valid Login
-**ID:** TC_LOGIN_001  
-**Steps:**
-1. Go to login page  
-2. Enter valid email and password  
-3. Click Login  
+---
+
+## 🔐 Feature: User Login  
+
+---
+
+### ✅ Test Case 1: Valid Login  
+
+**Test Case ID:** TC_LOGIN_001  
+**Priority:** High  
+**Precondition:** User is registered  
+
+**Steps to Reproduce:**  
+1. Navigate to login page  
+2. Enter valid email address  
+3. Enter valid password  
+4. Click on "Login" button  
 
 **Expected Result:**  
-User logs in successfully and is redirected  
+User is successfully logged in and redirected to the homepage/dashboard  
 
 ---
 
-### ❌ Test Case 2: Invalid Password
-**ID:** TC_LOGIN_002  
-**Steps:**
-1. Enter valid email  
-2. Enter wrong password  
-3. Click Login  
+### ❌ Test Case 2: Invalid Password  
+
+**Test Case ID:** TC_LOGIN_002  
+**Priority:** High  
+**Precondition:** User is registered  
+
+**Steps to Reproduce:**  
+1. Navigate to login page  
+2. Enter valid email  
+3. Enter incorrect password  
+4. Click "Login"  
 
 **Expected Result:**  
-Error message is displayed  
+Error message is displayed: *"Invalid email or password"*  
+User remains on login page  
 
 ---
 
-### ⚠️ Test Case 3: Empty Fields
-**ID:** TC_LOGIN_003  
-**Steps:**
-1. Leave fields empty  
-2. Click Login  
+### ⚠️ Test Case 3: Empty Fields Validation  
+
+**Test Case ID:** TC_LOGIN_003  
+**Priority:** Medium  
+
+**Steps to Reproduce:**  
+1. Navigate to login page  
+2. Leave email and password fields empty  
+3. Click "Login"  
 
 **Expected Result:**  
-Validation messages appear  
+Validation messages displayed:  
+- "Email is required"  
+- "Password is required"  
 
 ---
 
-## 🐞 Bug Reports
+### 📱 Test Case 4: Mobile Responsiveness  
 
-### 🐛 BUG_001: Login Button Not Working
-**Steps:**
-1. Enter valid credentials  
-2. Click Login  
+**Test Case ID:** TC_LOGIN_004  
+**Priority:** Medium  
 
-**Expected:** User logs in  
-**Actual:** Nothing happens  
+**Steps to Reproduce:**  
+1. Open login page on mobile device or browser DevTools  
+2. Observe layout and alignment  
 
-**Severity:** High  
+**Expected Result:**  
+- All UI elements are properly aligned  
+- No overlapping or broken layout  
 
 ---
 
-### 🐛 BUG_002: No Error Message
-**Steps:**
-1. Enter wrong credentials  
-2. Click Login  
+### 🔒 Test Case 5: Password Masking  
 
-**Expected:** Error message shown  
-**Actual:** No message  
+**Test Case ID:** TC_LOGIN_005  
+**Priority:** Low  
+
+**Steps to Reproduce:**  
+1. Navigate to login page  
+2. Enter password in password field  
+
+**Expected Result:**  
+Password is masked (hidden characters)  
+
+---
+
+## 🐞 Bug Reports  
+
+---
+
+### 🐛 BUG_001: Login Button Not Responding  
+
+**Severity:** Critical  
+**Priority:** High  
+**Environment:** Chrome / Windows 10  
+
+**Steps to Reproduce:**  
+1. Navigate to login page  
+2. Enter valid credentials  
+3. Click "Login" button  
+
+**Expected Result:**  
+User should be logged in  
+
+**Actual Result:**  
+No action occurs after clicking the button  
+
+---
+
+### 🐛 BUG_002: Missing Error Message for Invalid Login  
+
+**Severity:** Major  
+**Priority:** High  
+
+**Steps to Reproduce:**  
+1. Enter invalid email or password  
+2. Click "Login"  
+
+**Expected Result:**  
+Error message should be displayed  
+
+**Actual Result:**  
+No feedback is provided to the user  
+
+---
+
+### 🐛 BUG_003: UI Overlap on Mobile Devices  
 
 **Severity:** Medium  
+**Priority:** Medium  
+
+**Steps to Reproduce:**  
+1. Open login page on small screen device  
+2. Observe layout  
+
+**Expected Result:**  
+Responsive and usable layout  
+
+**Actual Result:**  
+Input fields overlap and are difficult to use  
+
+---
+
+## 🧠 Skills Demonstrated  
+
+- Manual Testing  
+- Test Case Design  
+- Bug Reporting  
+- Functional Testing  
+- UI/UX Testing  
+- Attention to Detail  
+
+---
+
+## 📌 Tools  
+
+- Browser Developer Tools  
+- Basic knowledge of Jira  
+- Basic knowledge of Postman  
+
+---
+
+## 🚀 Notes  
+
+This project simulates real-world QA processes and demonstrates my ability to identify, document, and communicate software issues effectively.
